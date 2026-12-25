@@ -20,7 +20,9 @@ To determine the frequency of oscillations of the Colpitts oscillator.
 | 8 | Bread Board & Connecting Wires | - | As Required |
 
 ## CIRCUIT DIAGRAM:
-<img width="837" height="452" alt="image" src="https://github.com/user-attachments/assets/5044d962-5bf0-4f25-bfbd-658fb7ce7a01" />
+
+<img width="951" height="1582" alt="WhatsApp Image 2026-12-25 at 10 25 38 AM" src="https://github.com/user-attachments/assets/c3dbf4d1-b324-409d-bcaf-674aaff6be16" />
+
 
 ## FORMULA USED:
 
