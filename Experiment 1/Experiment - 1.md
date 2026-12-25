@@ -90,7 +90,9 @@ Where:
 | 7 | 0.7 | 15.8 | 4.2 | 28.0 |
 
 ## Model Graph
-<img width="720" height="350" alt="image" src="https://github.com/user-attachments/assets/e9188c12-6b97-47ac-a1e2-673f43514bb3" />
+
+<img width="911" height="463" alt="WhatsApp Image 2026-12-25 at 10 25 10 AM" src="https://github.com/user-attachments/assets/a6874783-d00c-41f6-8715-8116b99dfdba" />
+
 
 ## Graph (plotted from observed readings)
 
