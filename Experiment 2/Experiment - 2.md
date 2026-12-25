@@ -72,7 +72,7 @@ Input Voltage V<sub>in</sub> ≈ 11 V (series resistor R<sub>S</sub> = 1 KΩ)
 | 11 | 2450 | 5.2 |
 
 ## MODEL GRAPH:
-<img width="577" height="216" alt="image" src="https://github.com/user-attachments/assets/2a12cf17-36ca-4947-8f74-f55f4b308038" />
+<img width="907" height="504" alt="WhatsApp Image 2026-12-25 at 10 25 17 AM" src="https://github.com/user-attachments/assets/7568425e-2566-4247-899a-9ec36cec9bfb" />
 
 ### LOAD REGULATION:
 
