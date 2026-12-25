@@ -76,7 +76,9 @@ V<sub>DS</sub> = 3V
 \* Recorded as 2 mA. With V<sub>DS</sub> = 0 the drain current must be 0, so this is taken as a recording error and corrected to 0. V<sub>GS</sub> was also recorded without its sign. For an N-channel JFET the gate is reverse-biased, so V<sub>GS</sub> is negative.
 
 ## MODEL GRAPH:
-<img width="562" height="322" alt="image" src="https://github.com/user-attachments/assets/61550140-6a0d-4c0c-b450-ab13a33a563b" />
+
+<img width="932" height="455" alt="WhatsApp Image 2026-12-25 at 10 25 23 AM" src="https://github.com/user-attachments/assets/dd2775fb-c7c4-418b-abda-6ddba0f7c2e4" />
+
 
 ## GRAPH (plotted from observed readings):
 
